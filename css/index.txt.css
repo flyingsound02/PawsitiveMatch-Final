@@ -1,0 +1,338 @@
+main { 
+  padding: 20px 160px;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+}
+
+.layout-content-container { 
+  display: flex;
+  flex-direction: column;
+  max-width: 960px;
+  flex: 1;
+}
+
+.hero-section-container {
+  container-type: inline-size;
+}
+.hero-section-padding {
+  padding: 16px;
+}
+.hero-section {
+  display: flex;
+  min-height: 480px;
+  flex-direction: column;
+  gap: 24px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 0.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.1) 0%,
+      rgba(0, 0, 0, 0.4) 100%
+    ),
+    url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpfb9U8trYym5nndlJ6SNYT5x9Be_vdZNc9YclE5G28PLrwT3_-Hos8y4AqTGsM_U4PK3iDV6g2XBsX-zCMPtYjkj2HDSjwRP86vBN4xEykgpRuBIz--SXCjhXGoluH5nPwGLO_6ipagueBS0Jrq9WMA6V8wgTL-m3cD3YN1v5b8jfyeml21A8QfkaM5z-8sFg2Zwfc572PxEGhJm3p1W4FAcngXOC6UBGLdBoqjx7Dc8FhUHF6myZa2g02YapYPXA8OWYhCQZ7Xk");
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+h1 { 
+  color: white;
+  font-size: 2.25rem;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.033em;
+}
+.hero-content h2 { 
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.cta-button {
+  display: flex;
+  min-width: 84px;
+  max-width: 480px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 9999px;
+  height: 40px;
+  padding: 0 16px;
+  background-color: #ec6a36;
+  color: #fcf9f8;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.015em;
+  border: none;
+  text-decoration: none;
+}
+.section-title {
+  color: #1b110e;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  padding: 20px 16px 12px;
+}
+.featured-animals,
+.success-stories {
+  display: flex;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.featured-animals::-webkit-scrollbar,
+.success-stories::-webkit-scrollbar {
+  display: none;
+}
+.featured-animals > div,
+.success-stories > div {
+  display: flex;
+  align-items: stretch;
+  padding: 16px;
+  gap: 12px;
+}
+.animal-card,
+.story-card {
+  display: flex;
+  height: 100%;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  border-radius: 0.5rem;
+  min-width: 160px;
+}
+.animal-image {
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  border-radius: 0.75rem;
+}
+#buddy {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZrm57yL6GD-0K8cCoF3e2RI7ElgAS7FZjH8OHoyMunGHS6msCopzbBRK-f2zwvT1wElg3AQRSzubjxoOFvGRxU1LtfaoLi5BWUdIcIeb57v4i_Djye5FANeyS-dNarIn0YObb7z6RGx9vKI8p8cn-2-TG0RhkxExKw98iYUO1b1gHMinYUSa0tgl38kUZkTmFQhcaJDO58VSoBMx5wHr1VxtDU5Ag3wYYbx89ixI8b-C-tv2AI6JncL0BMeUhuUdsR5N7gaSssPA");
+}
+#whiskers {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2lelbV4bs0SOHoqg7uPGSrfB-meAFkJ-s5-hukw39PsBPvhHxrLpQs8XbjThp-SLZ2V0N1wVTiXdckCUYR4oa6ZUgHPYVkLcksrSmBvXAj8eouL40U4vAO69O1mv5E_yNjRiBjwZc8zmbRpXbgaa5FEYT6BK5-1nR6-2-xTvDFzBgjryj-lCwVbRrSf5QYIHDW8YB14doG7dFuIPLMvepwGFUwh8f2MQLdXbJDF3h-P6fIuOo9w4cmAIMM-K1ZtlunCP0tf_fFJU");
+}
+#charlie {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCF9oHGicMW2_gGSRfy-r4Zb4XqP9oPUwDbcBB4RWh0Qko5hgC2A8dT9A-UfOoXHfZ31BSXLNXHphedNnd349pdSMZCMKlrr1XeMhRc6jImGtTqVSHtoQO500KzA0ipZqMxdkLM9WlEHuPaSdSqmD7UmUq9dsTHqY1fIfBAe-bxLPK645KocACh2-nea92tnFyMARANmNbCndtjSPJRI16pSu54B9uO4yh2tJsdfsNSLQSCMDpg1YvkCq-tYEZ_FHFKV13wl5bnPnk");
+}
+#luna {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDNBV1T3qs5O5FYbXw3DyQ4N4n8aMdYs85gLiVy0yGXBB6NqydTFHcN652yazGRZJTREKSd-z25TLq_W4M27BgHRus7LMTCm4IyQAxeNcQPs8Cno83JNIWHk2dItpSxE9G5qLDD6jsHi_HqRsO3TsU1nDIHNssb9U-SqOUIGDx8VKl93GihNCLVovgZu67jz8QeIlr-pve4fzaugtRgoIadYjzS_0dxTO_jztpt2OBnX4gZVUwpraYZlgpvIl0g7l_yhCkjd3XcFQo");
+}
+.animal-name {
+  color: #1b110e;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.animal-details {
+  color: #99624d;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.how-it-works-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 16px 40px;
+  container-type: inline-size;
+}
+.how-it-works-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.how-it-works-header h1 {
+  color: #1b110e;
+  letter-spacing: normal;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  max-width: 720px;
+}
+.how-it-works-header p {
+  color: #1b110e;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 720px;
+}
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(158px, 1fr));
+  gap: 12px;
+  padding: 0;
+}
+.step-card {
+  display: flex;
+  flex: 1;
+  gap: 12px;
+  border-radius: 0.5rem;
+  border: 1px solid #e7d6d0;
+  background-color: #fcf9f8;
+  padding: 16px;
+  flex-direction: column;
+}
+.step-icon {
+  color: #1b110e;
+}
+.step-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.step-content h2 {
+  color: #1b110e;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.step-content p {
+  color: #99624d;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.volunteer-section-container {
+  container-type: inline-size;
+}
+.volunteer-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 24px;
+  padding: 40px 16px;
+}
+.volunteer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+.text-center { 
+  text-align: center;
+}
+.volunteer-content h1 { 
+  color: #1b110e;
+  letter-spacing: normal;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.volunteer-content p {
+  color: #1b110e;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.volunteer-button-container {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+}
+.volunteer-button { 
+  flex-grow: 1;
+}
+.story-image {
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  border-radius: 0.75rem;
+}
+#smiths {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCW4CP3rALHwCwNn527OqVmdzjzAWu1SC2mMYuzCr3BbrnS_lN0JFllf38flWM7Ub1ce_qrpdd5RDmXhb3SE_a_pQsQnpQyVU6e38avCW8nKSS0mFhu08qT1Bh-WcJ2hSWDHUU5gN5VnP1z5X3Nl5xxIKYh3ztuoHoKkrDsH0vfc0PAeaYIIjdzKL59bWyntr1BZ9mjEJDCz6SlE6JRogHk5v9ZTHE1kje3z0AzOo-aLZmLv4DXPPoYvUsotEKI1k7tc0DjW21Do60");
+}
+#sarah {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpsSvCm6BbMXq7o4CuvCuHbYRZBwivE5B8F33wivabP2z2mFAzRmu076D7wL8ESSVe0l7WTneahf5TNqSljcNs5QaOYKT5ql0xmc6BDz3s7Y2uVs5nSL9J0F-eduxuhpp6FMkvUxptqdyuL5hudjcMg3_kXlI3x8wvMVMqUW6KnHbf9xlyylr55po7g7j7p1B7QE1iuKUINABGNsDQRnOgmPDY5ruJeAo9tx1yZJhBV4LLbTjO5tyP8T0jIeSXx12R_w22YuNPbGI");
+}
+#david {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSsix1jUSHMJyHE3S0WH-g8qhgSASQpcrO5MZN-DebGXePKly7hEgyuzxYvAktPMqwZy9-hVVRJ5Se_cJs050rBi3PChcWZHT1JjL8wMBAfbx1Ug9dpf7uJL5hKj-OPzGLVjAdPGXYfCRQ69uw75yg5zn1158DfTYyuwA3B4KZU8yUy3qkJJE5xdLswjdmbM0CvyyrnBy6hJFE5rBGXq-3RO5I0eFRYriUI0W2SRDM_8WFkqZO_r-oAe1NoCEFMpsdTrK7hqKCNFA");
+}
+.story-title {
+  color: #1b110e;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.story-details {
+  color: #99624d;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.truncate { 
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (min-width: 480px) {
+  .hero-section {
+    gap: 32px;
+    border-radius: 0.75rem;
+  }
+  .hero-content h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -0.033em;
+  }
+  .hero-content h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  .cta-button {
+    height: 48px;
+    padding: 0 20px;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.015em;
+  }
+  .how-it-works-header h1 {
+    font-size: 2.25rem;
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -0.033em;
+  }
+  .volunteer-section {
+    gap: 32px;
+    padding: 80px 40px;
+  }
+  .volunteer-content h1 {
+    font-size: 2.25rem;
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -0.033em;
+  }
+  .cta-button.volunteer-button { 
+    height: 48px;
+    padding: 0 20px;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.015em;
+  }
+}
